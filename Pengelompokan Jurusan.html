@@ -1,0 +1,274 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Eksplorasi RIASEC & Link Kampus</title>
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css" rel="stylesheet">
+    <style>
+        @import url('https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;600;800&display=swap');
+        body { font-family: 'Plus Jakarta Sans', sans-serif; scroll-behavior: smooth; }
+        .tab-active { border-bottom: 4px solid #4f46e5; color: #4f46e5; font-weight: bold; }
+        .uni-link:hover { color: #4f46e5; text-decoration: underline; }
+        .gradient-card { background: linear-gradient(135deg, #f8fafc 0%, #f1f5f9 100%); }
+    </style>
+</head>
+<body class="bg-slate-50 text-slate-900">
+
+    <header class="bg-white border-b sticky top-0 z-50 shadow-sm">
+        <div class="max-w-6xl mx-auto px-6 py-4 flex justify-between items-center">
+            <div class="flex items-center gap-2">
+                <div class="bg-indigo-600 p-2 rounded-lg text-white">
+                    <i class="fas fa-map-marked-alt text-xl"></i>
+                </div>
+                <h1 class="text-xl font-extrabold tracking-tight">Portal<span class="text-indigo-600">RIASEC</span></h1>
+            </div>
+            <span class="hidden md:block text-xs font-bold bg-indigo-100 text-indigo-700 px-3 py-1 rounded-full uppercase">Update 2024: Link Resmi Kampus</span>
+        </div>
+    </header>
+
+    <main class="max-w-6xl mx-auto px-6 py-10">
+        
+        <div class="text-center mb-12">
+            <h2 class="text-3xl font-extrabold text-slate-800 mb-4">Rujukan Jurusan & Website Resmi Kampus</h2>
+            <p class="text-slate-600 max-w-2xl mx-auto italic">Klik pada tab kepribadianmu untuk melihat daftar jurusan dan langsung akses website resmi fakultas tujuanmu.</p>
+        </div>
+
+        <div class="flex flex-wrap justify-center gap-2 mb-10 border-b overflow-x-auto">
+            <button onclick="showSection('R')" id="tab-R" class="px-5 py-3 tab-active uppercase text-xs tracking-widest transition-all">Realistic</button>
+            <button onclick="showSection('I')" id="tab-I" class="px-5 py-3 text-slate-500 uppercase text-xs tracking-widest transition-all">Investigative</button>
+            <button onclick="showSection('A')" id="tab-A" class="px-5 py-3 text-slate-500 uppercase text-xs tracking-widest transition-all">Artistic</button>
+            <button onclick="showSection('S')" id="tab-S" class="px-5 py-3 text-slate-500 uppercase text-xs tracking-widest transition-all">Social</button>
+            <button onclick="showSection('E')" id="tab-E" class="px-5 py-3 text-slate-500 uppercase text-xs tracking-widest transition-all">Enterprising</button>
+            <button onclick="showSection('C')" id="tab-C" class="px-5 py-3 text-slate-500 uppercase text-xs tracking-widest transition-all">Conventional</button>
+        </div>
+
+        <div id="content-area">
+
+            <section id="sec-R" class="riasec-content animate-in fade-in duration-500">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-blue-600 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Realistic (R)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Fokus pada aktivitas praktis, teknis, dan fisik. Tipe ini sangat cocok untuk bidang rekayasa dan pengolahan sumber daya alam.</p>
+                        <div class="space-y-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-blue-200 mb-2 italic">Teknik Sipil</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://tsipil.ugm.ac.id/id/" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Teknik Sipil</a></li>
+                                    <li><a href="https://itb.ac.id/program-studi-sarjana-teknik-sipil" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>ITB - Teknik Sipil</a></li>
+                                    <li><a href="https://civil.ui.ac.id/" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UI - Civil Engineering</a></li>
+                                    <li><a href="https://sipil.undip.ac.id/" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNDIP - Sipil</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="grid grid-cols-1 gap-4">
+                        <div class="gradient-card p-6 rounded-2xl border border-slate-200 shadow-sm">
+                            <h4 class="font-extrabold text-blue-800 mb-4">Jurusan Teknik Lainnya:</h4>
+                            <div class="flex flex-wrap gap-2 text-sm">
+                                <span class="bg-white px-3 py-1 border rounded-full">Teknik Mesin</span>
+                                <span class="bg-white px-3 py-1 border rounded-full">Teknik Elektro</span>
+                                <span class="bg-white px-3 py-1 border rounded-full">Teknik Industri</span>
+                                <span class="bg-white px-3 py-1 border rounded-full">Pertambangan</span>
+                                <span class="bg-white px-3 py-1 border rounded-full">Agroteknologi</span>
+                                <span class="bg-white px-3 py-1 border rounded-full">Kehutanan</span>
+                            </div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec-I" class="riasec-content hidden">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-emerald-700 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Investigative (I)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Menyukai riset, analisis data, dan eksplorasi ilmiah. Cocok untuk bidang teknologi masa depan dan kesehatan.</p>
+                        <div class="space-y-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-emerald-200 mb-2 italic">Teknik Informatika & CS</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://stei.itb.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>ITB - STEI</a></li>
+                                    <li><a href="https://cs.ui.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UI - Ilmu Komputer</a></li>
+                                    <li><a href="https://tik.ft.ugm.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Tek. Informasi</a></li>
+                                    <li><a href="https://binus.ac.id/program/computer-science" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>BINUS - Computer Science</a></li>
+                                    <li><a href="https://if.telkomuniversity.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>Telkom Univ - Informatika</a></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-emerald-200 mb-2 italic">Kedokteran & Farmasi</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://fk.ui.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UI - Kedokteran</a></li>
+                                    <li><a href="https://fk.ugm.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Kedokteran</a></li>
+                                    <li><a href="https://farmasi.ugm.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Farmasi</a></li>
+                                    <li><a href="https://fa.itb.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>ITB - Farmasi</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gradient-card p-6 rounded-2xl border border-slate-200 shadow-sm self-start">
+                        <h4 class="font-extrabold text-emerald-800 mb-4 italic">Kesehatan Lainnya:</h4>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="bg-white px-3 py-1 border rounded-full">Biologi</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Fisika</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Sistem Informasi</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Data Science</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Ilmu Gizi</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec-A" class="riasec-content hidden">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-purple-700 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Artistic (A)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Ekspresif, kreatif, dan inovatif. Menyukai kebebasan dalam berkarya melalui media visual dan suara.</p>
+                        <div class="bg-white/10 p-4 rounded-xl">
+                            <h4 class="font-bold text-purple-200 mb-2 italic">Seni & Desain</h4>
+                            <ul class="text-sm space-y-2">
+                                <li><a href="https://umn.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UMN - Komunikasi & Desain</a></li>
+                                <li><a href="https://isi.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>ISI Yogyakarta</a></li>
+                                <li><a href="https://ikj.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>IKJ - Kesenian Jakarta</a></li>
+                            </ul>
+                        </div>
+                    </div>
+                    <div class="gradient-card p-6 rounded-2xl border border-slate-200">
+                        <h4 class="font-extrabold text-purple-800 mb-4">Jurusan Kreatif:</h4>
+                        <div class="grid grid-cols-2 gap-3 text-sm">
+                            <div class="bg-white p-2 border rounded shadow-sm">DKV</div>
+                            <div class="bg-white p-2 border rounded shadow-sm">Animasi</div>
+                            <div class="bg-white p-2 border rounded shadow-sm">Film & TV</div>
+                            <div class="bg-white p-2 border rounded shadow-sm">Fotografi</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec-S" class="riasec-content hidden">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-yellow-500 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Social (S)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Senang membantu, mengajar, dan melayani masyarakat. Pilihan utama untuk calon pendidik dan tenaga kesehatan.</p>
+                        <div class="space-y-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-yellow-100 mb-2 italic">BK & Pendidikan</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://bk.upi.edu" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UPI - Bimbingan Konseling</a></li>
+                                    <li><a href="https://bk.unj.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNJ - Bimbingan Konseling</a></li>
+                                    <li><a href="https://pgsd.fip.uny.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNY - PGSD</a></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-yellow-100 mb-2 italic">Kesehatan & Psikologi</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://fk.unair.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNAIR - Kedokteran/Perawat</a></li>
+                                    <li><a href="https://fk.unpad.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNPAD - Kedokteran</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gradient-card p-6 rounded-2xl border border-slate-200">
+                        <h4 class="font-extrabold text-yellow-800 mb-4">Bidang Pelayanan:</h4>
+                        <div class="flex flex-wrap gap-2 text-sm">
+                            <span class="bg-white px-3 py-1 border rounded-full">Kesehatan Masyarakat</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Kesejahteraan Sosial</span>
+                            <span class="bg-white px-3 py-1 border rounded-full">Pendidikan Bahasa</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec-E" class="riasec-content hidden">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-orange-600 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Enterprising (E)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Berjiwa kepemimpinan, jago negosiasi, dan tertarik pada bisnis. Pintu menuju karier manajer dan diplomat.</p>
+                        <div class="space-y-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-orange-200 mb-2 italic">Manajemen & Komunikasi</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://manajemen.feb.ui.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UI - Manajemen</a></li>
+                                    <li><a href="https://fikom.unpad.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNPAD - Komunikasi</a></li>
+                                    <li><a href="https://pmb.prasetiyamulya.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>Prasetiya Mulya - Bisnis</a></li>
+                                </ul>
+                            </div>
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-orange-200 mb-2 italic">Hubungan Internasional</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://hi.fisipol.ugm.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Hub. Internasional</a></li>
+                                    <li><a href="https://hi.fisip.unair.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNAIR - Hub. Internasional</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gradient-card p-6 rounded-2xl border border-slate-200">
+                        <h4 class="font-extrabold text-orange-800 mb-4">Jurusan Strategis:</h4>
+                        <div class="grid grid-cols-1 gap-2 text-sm text-orange-900">
+                            <div class="bg-white p-2 border rounded">Bisnis Digital</div>
+                            <div class="bg-white p-2 border rounded">Kewirausahaan</div>
+                            <div class="bg-white p-2 border rounded">Ilmu Politik</div>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <section id="sec-C" class="riasec-content hidden">
+                <div class="grid lg:grid-cols-2 gap-8">
+                    <div class="p-8 bg-slate-700 text-white rounded-3xl shadow-xl">
+                        <h3 class="text-3xl font-bold mb-4">Conventional (C)</h3>
+                        <p class="mb-6 opacity-90 leading-relaxed">Tipe yang teliti dengan data dan sangat terorganisir. Bidang akuntansi dan keuangan adalah rumahmu.</p>
+                        <div class="space-y-4">
+                            <div class="bg-white/10 p-4 rounded-xl">
+                                <h4 class="font-bold text-slate-300 mb-2 italic">Akuntansi & Keuangan</h4>
+                                <ul class="text-sm space-y-2">
+                                    <li><a href="https://feb.ui.ac.id/akuntansi/" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UI - Akuntansi</a></li>
+                                    <li><a href="https://akuntansi.feb.ugm.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UGM - Akuntansi</a></li>
+                                    <li><a href="https://akuntansi.feb.unair.ac.id" target="_blank" class="hover:underline"><i class="fas fa-link mr-2"></i>UNAIR - Akuntansi</a></li>
+                                </ul>
+                            </div>
+                        </div>
+                    </div>
+                    <div class="gradient-card p-6 rounded-2xl border border-slate-200">
+                        <h4 class="font-extrabold text-slate-800 mb-4">Bidang Administratif:</h4>
+                        <ul class="list-disc ml-5 text-sm space-y-2 text-slate-600 font-medium">
+                            <li>Perbankan</li>
+                            <li>Administrasi Publik</li>
+                            <li>Manajemen Logistik</li>
+                            <li>Sistem Informasi Akuntansi</li>
+                        </ul>
+                    </div>
+                </div>
+            </section>
+
+        </div>
+
+        <div class="mt-20 p-8 border-t border-slate-200 text-center">
+            <p class="text-slate-400 text-xs mb-2 italic">Informasi website fakultas dapat berubah sewaktu-waktu sesuai kebijakan universitas masing-masing.</p>
+            <p class="text-slate-500 font-bold text-sm">Teruslah mengeksplorasi hingga kamu menemukan tujuanmu!</p>
+        </div>
+
+    </main>
+
+    <script>
+        function showSection(type) {
+            // Hide all sections
+            document.querySelectorAll('.riasec-content').forEach(el => el.classList.add('hidden'));
+            
+            // Show selected section
+            document.getElementById('sec-' + type).classList.remove('hidden');
+            
+            // Reset tab styles
+            document.querySelectorAll('button[id^="tab-"]').forEach(btn => {
+                btn.classList.remove('tab-active');
+                btn.classList.add('text-slate-500');
+            });
+            
+            // Activate current tab
+            const activeTab = document.getElementById('tab-' + type);
+            activeTab.classList.add('tab-active');
+            activeTab.classList.remove('text-slate-500');
+        }
+    </script>
+</body>
+</html>
